@@ -52,10 +52,8 @@ Daher existiert schon das Verzeichnis /opt/sunmonitor und die Datenbank.
 
 ### Installation auf einem Server im Intranet, z.B auf einem Raspberry-Pi
 <pre>
-# Verzeichnis anlegen: 
 BASE=/opt/sunmonitor
 cd $BASE
-# Service anlegen, Webserver 
 DOMAIN=localhost
 sudo ./installSunServer $DOMAIN
 # Sprache einstellen:
@@ -100,4 +98,3 @@ cp sunserver.i18n.$LANG_SRC sunserver.i18n.$LANG_TRG
 test -e sunserver.i18n.current && rm sunserver.i18n.current
 ln -s sunserver.i18n.$LANG_TRG sunserver.i18n.current
 </pre>
-
