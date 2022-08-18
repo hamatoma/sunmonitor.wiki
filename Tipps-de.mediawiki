@@ -2,7 +2,7 @@
 Dieses Script ist ein Baustein, um bei täglich wechselnden IP-Adressen dennoch Zugriffsmöglichkeiten für den SunMonitor zu haben,
 ohne dass DynDNS oder ähnliches bemüht wird.
 
-Es wird ein Server im Internet angesprochen (hier setip.example.com), der dann die IP-Adresse aus dem Zugriff ermitteln kann.
+Es wird ein Server im Internet angesprochen (hier myip.example.com), der dann die IP-Adresse aus dem Zugriff ermitteln kann.
 <pre>
 let remoteurl = "http://myip.example.com/setip.php?hostname=sunmonitor&script=setip";
 let maxfails = 1000;
