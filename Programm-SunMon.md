@@ -30,7 +30,7 @@ SunMon.py daemon -v
 ## Konfiguration
 Eine Beispielskonfiguration kann mit "SunMon.py example" ausgegeben werden:
 
-Die Konfiguration muss unter /etc/sunmonitor/monitor.conf angelegt werden:
+Die Konfiguration muss unter /etc/sunmonitor/monitor.sun.conf angelegt werden:
 <pre>
 # Configuration for sunmonitor
 log.max.errors=100
